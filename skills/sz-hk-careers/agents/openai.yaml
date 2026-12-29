@@ -1,0 +1,4 @@
+interface:
+  display_name: "深港医学求职"
+  short_description: "结合现有职业路线、单位档案和薪酬证据，指导医学博士准备深港秋招"
+  default_prompt: "用 $sz-hk-careers 接入求职项目，结合我的背景给出优先岗位、依据和本周行动。"

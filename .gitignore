@@ -1,0 +1,16 @@
+.env*
+secrets/
+runtime/
+tmp/
+*.exe
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.pem
+*.key
+*.pfx
+__pycache__/
+*.pyc
